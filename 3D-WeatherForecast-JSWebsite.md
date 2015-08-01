@@ -1,6 +1,6 @@
 A javascript project utilising BabylonJS for 3D
 
-Creates a 3D environmen and updates weather based on forecast in a
+Creates a 3D environment and updates weather based on forecast in a
 local
 text file.
 
